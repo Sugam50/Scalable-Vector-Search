@@ -1,0 +1,10 @@
+fastapi==0.95.2
+uvicorn[standard]==0.22.0
+pydantic==2.5.1
+pinecone-client==2.2.1
+openai==1.8.0
+sentence-transformers==2.2.2
+numpy==1.26.0
+python-dotenv==1.0.0
+python-json-logger==2.0.4
+
